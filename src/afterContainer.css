@@ -1,0 +1,261 @@
+/* THIS CSS FILE STYLES FROM THE ABOUT ME SECTION */
+:root {
+    --BG-BLACK-900: #f2f2fc;
+    --BG-BLACK-100: #fdf9ff;
+    --BG-BLACK-50: #e8dfec;
+    --TEXT-BLACK-900: #302e4d;
+    --TEXT-BLACK-700: #504e70;
+    --SKIN-COLOR: #ec1839
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.shadow-dark {
+    box-shadow: 0 0 20px gray;
+}
+
+.section .container {
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+
+.section-title {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 60px;
+    margin-left: -14px;
+}
+
+.section-title h2 {
+    font-size: 40px;
+    color: var(--TEXT-BLACK-900);
+    font-weight: 700;
+    position: relative;
+}
+
+.section-title h2::before {
+    content: "";
+    height: 4px;
+    width: 50px;
+    background-color: var(--SKIN-COLOR);
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+.section-title h2::after {
+    content: "";
+    height: 4px;
+    width: 25px;
+    background-color: var(--SKIN-COLOR);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 8px;
+}
+
+/*ABOUT*/
+.about-section .about-content {
+    flex-direction: 0 0 100%;
+    max-width: 100%; 
+}
+
+.about-section .about-content .about-text {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+.about-section .about-content .about-text h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: var(--TEXT-BLACK-700);
+}
+
+.about-section .about-content .about-text h3 span {
+    color: var(--SKIN-COLOR);
+}
+
+.about-section .about-content .about-text p {
+    font-size: 16px;
+    line-height: 25px;
+    color: var(--TEXT-BLACK-700);
+}
+
+.about-section .about-content .personal-info {
+    flex: 0 0 60%;
+    max-width: 60%;
+    margin-top: 40px;
+}
+
+.about-section .about-content .personal-info .info-item {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+.about-section .about-content .skills {
+    flex: 0 0 40%;
+    max-width: 40%;
+    margin-top: 40px;
+}
+
+.row .info-item {
+    padding-left: 15px;
+}
+
+.about-section .about-content .personal-info .info-item p {
+    font-weight: 600;
+    padding: 10px 0;
+    font-size: 16px;
+    color: var(--TEXT-BLACK-900);
+    border-bottom: 1px solid var(--BG-BLACK-50);
+}
+
+.about-section .about-content .personal-info .info-item p span {
+    font-weight: 400;
+    color: var(--TEXT-BLACK-700);
+    margin-left: 4px;
+    display: inline-block;
+}
+
+.row .buttons {
+    padding-left: 15px;
+    margin-top: 30px;
+}
+
+.row .buttons .btn {
+    margin-right: 15px;
+    margin-top: 10px;
+}
+
+.skills, .skill-item {
+    padding-left: 25px;
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 25px;
+}
+
+.skills .skill-item h5 {
+    line-height: 40px;
+    font-weight: 400;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+
+.skills .skill-item .progress {
+    background-color: var(--BG-BLACK-50);
+    height: 7px;
+    border-radius: 4px;
+    width: 100%;
+    position: relative;
+}
+
+.skills .skill-item .skill-percentage {
+    top: -40px;
+    position: absolute;
+    right: 0;
+    color: var(--TEXT-BLACK-900);
+    font-weight: 400;
+}
+
+.skills .skill-item .progress .progress-in {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    border-radius: 4px;
+    background-color: var(--SKIN-COLOR);
+}
+
+.education, .experience {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-top: 30px;
+    /* padding-left: 15px; */
+}
+
+.education h3.title, .experience h3.title {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 700;
+    color: var(--TEXT-BLACK-900);
+}
+
+.timeline-box {
+    padding-left: 15px;
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+.timeline {
+    background-color: var(--BG-BLACK-100);
+    padding: 30px 15px;
+    border: 1px solid var(--BG-BLACK-50);
+    border-radius: 10px;
+    width: 100%;
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.timeline .timeline-item {
+    position: relative;
+    padding-left: 37px;
+    padding-bottom: 50px;
+}
+
+.timeline .timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline .timeline-item::before {
+    content: " ";
+    width: 1px;
+    position: absolute;
+    height: 100%;
+    left: 7px;
+    top: 0;
+    background-color: var(--SKIN-COLOR);
+}
+
+.timeline .circle-dot {
+    position: absolute;
+    left: 0;
+    top: 3px;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-color: var(--SKIN-COLOR);
+}
+
+.timeline .timeline-date {
+    font-weight: 400;
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: var(--TEXT-BLACK-700);
+}
+
+.timeline .timeline-date .fa {
+    margin-right: 5px;
+}
+
+.timeline .timeline-title {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.timeline .timeline-text {
+    line-height: 25px;
+    font-size: 16px;
+    text-align: justify;
+    color: var(--TEXT-BLACK-700);
+}
+
+.experience .timeline-box {
+    margin-left: 15px;
+}
+
+.experience .title {
+    margin-left: 20px;
+}

@@ -1,0 +1,75 @@
+/* THIS CSS FILE STYLES THE SERVICES SECTION */
+:root {
+    --BG-BLACK-900: #f2f2fc;
+    --BG-BLACK-100: #fdf9ff;
+    --BG-BLACK-50: #e8dfec;
+    --TEXT-BLACK-900: #302e4d;
+    --TEXT-BLACK-700: #504e70;
+    --SKIN-COLOR: #ec1839
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.padding-left-15 {
+    padding-left: 15px;
+}
+
+.service-section .service-item {
+    margin-bottom: 30px;
+    flex: 0 0 33.33%;
+    max-width: 33.33%;
+}
+
+.service-section .service-item .service-item-inner {
+    background-color: var(--BG-BLACK-100);
+    border: 1px solid var(--BG-BLACK-50);
+    border-radius: 10px;
+    padding: 30px 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.service-section .service-item .service-item-inner:hover {
+    box-shadow: 0 0 20px gray;
+}
+
+.service-section .service-item .service-item-inner .icon {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.service-section .service-item .service-item-inner .icon .fa {
+    font-size: 40px;
+    line-height: 60px;
+    color: var(--SKIN-COLOR);
+    transition: all 0.3s ease;
+} 
+
+.service-section .service-item .service-item-inner:hover .icon {
+    background-color: var(--SKIN-COLOR);
+}
+
+.service-section .service-item .service-item-inner:hover .icon .fa {
+    font-size: 25px;
+    color: #ffffff;
+}
+
+.service-section .service-item .service-item-inner h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: var(--TEXT-BLACK-900);
+    font-weight: 700;
+}
+
+.service-section .service-item .service-item-inner p {
+    font-weight: 16px;
+    color: var(--TEXT-BLACK-700);
+    line-height: 25px;
+}

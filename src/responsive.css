@@ -1,0 +1,92 @@
+/* THIS CSS FILE STYLES THE MEDIA QUERRY SECTION */
+:root {
+    --BG-BLACK-900: #f2f2fc;
+    --BG-BLACK-100: #fdf9ff;
+    --BG-BLACK-50: #e8dfec;
+    --TEXT-BLACK-900: #302e4d;
+    --TEXT-BLACK-700: #504e70;
+    --SKIN-COLOR: #ec1839
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.padding-left-15 {
+    padding-left: 15px;
+}
+
+@media (max-width: 1199px){
+    .aside {
+        left: -270px;
+    }
+
+    .main-container {
+        padding-left: 2px;
+    }
+
+    .about-section .about-content .personal-info .info-item p span {
+        display: block;
+        margin-left: 0;
+    }
+
+    .home-img::after {
+        right: -20px;
+    }
+}
+
+@media (max-width: 991px) {
+    .contact-section .contact-info-item,
+    .portfolio-section .portfolio-item,
+    .service-section .service-item {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+    .about-section .about-content .education,
+    .home-section .home-info {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .home-section .home-img {
+        display: none;
+    }
+
+    .service-section .section-title {
+        margin-left: 15px;
+    }
+
+    .experience .title,
+    .experience .timeline-box
+    {
+        margin-left: 0;
+    }
+
+    .education .title,
+    .education .timeline-box
+    {
+        margin-left: 15px;
+    }
+
+    .skills {
+        padding-left: 15px;
+    }
+
+    .personal-info, .about-content .about-text, 
+    .about-section .section-title {
+        padding-left: 15px;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-section .contact-form .col-6,
+    .contact-section .contact-info-item
+    .portfolio-section .portfolio-item,
+    .service-section .service-item,
+    .about-section .about-content .experience,
+    .about-section .about-content .education,
+    .about-section .about-content .skills,
+    .about-section .about-content .personal-info {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
